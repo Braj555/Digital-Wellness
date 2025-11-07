@@ -1,0 +1,227 @@
+.habit-tracker {
+  background: white;
+  border-radius: 20px;
+  padding: 2rem;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+}
+
+.habit-header {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.habit-header h2 {
+  color: #667eea;
+  margin-bottom: 0.5rem;
+  font-size: 2rem;
+}
+
+.habit-header p {
+  color: #666;
+  font-size: 1rem;
+}
+
+.habit-stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+.stat-box {
+  background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+  border-radius: 12px;
+  padding: 1rem;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.stat-icon {
+  font-size: 2rem;
+}
+
+.stat-info {
+  flex: 1;
+}
+
+.stat-value {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #667eea;
+  line-height: 1;
+}
+
+.stat-label {
+  font-size: 0.8rem;
+  color: #666;
+  margin-top: 0.25rem;
+}
+
+.habit-progress {
+  margin-bottom: 2rem;
+}
+
+.progress-bar-container {
+  width: 100%;
+  height: 12px;
+  background: #e9ecef;
+  border-radius: 10px;
+  overflow: hidden;
+  margin-bottom: 0.5rem;
+}
+
+.progress-bar {
+  height: 100%;
+  background: linear-gradient(90deg, #667eea 0%, #764ba2 100%);
+  border-radius: 10px;
+  transition: width 0.5s ease;
+}
+
+.progress-text {
+  color: #666;
+  font-size: 0.9rem;
+  text-align: center;
+}
+
+.habit-input {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+.habit-input-field {
+  flex: 1;
+  padding: 0.75rem 1rem;
+  border: 2px solid #e9ecef;
+  border-radius: 8px;
+  font-size: 1rem;
+  transition: border-color 0.2s;
+}
+
+.habit-input-field:focus {
+  outline: none;
+  border-color: #667eea;
+}
+
+.btn-add-habit {
+  padding: 0.75rem 1.5rem;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.btn-add-habit:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 15px rgba(102, 126, 234, 0.4);
+}
+
+.habits-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.habit-item {
+  background: #f8f9fa;
+  border-radius: 12px;
+  padding: 1rem 1.5rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: all 0.2s;
+  border: 2px solid transparent;
+}
+
+.habit-item:hover {
+  background: #e9ecef;
+  transform: translateX(5px);
+}
+
+.habit-item.completed {
+  background: rgba(102, 126, 234, 0.1);
+  border-color: #667eea;
+}
+
+.habit-content {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  flex: 1;
+}
+
+.habit-checkbox {
+  width: 20px;
+  height: 20px;
+  cursor: pointer;
+  accent-color: #667eea;
+}
+
+.habit-name {
+  color: #333;
+  font-weight: 500;
+  font-size: 1rem;
+}
+
+.habit-item.completed .habit-name {
+  text-decoration: line-through;
+  color: #666;
+}
+
+.habit-meta {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.habit-streak {
+  color: #667eea;
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+.btn-delete-habit {
+  background: none;
+  border: none;
+  color: #f5576c;
+  font-size: 1.5rem;
+  cursor: pointer;
+  width: 30px;
+  height: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  transition: all 0.2s;
+}
+
+.btn-delete-habit:hover {
+  background: #f5576c;
+  color: white;
+  transform: scale(1.1);
+}
+
+.no-habits {
+  text-align: center;
+  padding: 2rem;
+  color: #666;
+}
+
+@media (max-width: 768px) {
+  .habit-tracker {
+    padding: 1.5rem;
+  }
+
+  .habit-stats {
+    grid-template-columns: 1fr;
+  }
+
+  .habit-input {
+    flex-direction: column;
+  }
+}
+
